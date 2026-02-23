@@ -1,0 +1,15 @@
+# Custom Domain Configuration for GitHub Pages
+#
+# To use a custom domain with GitHub Pages:
+# 1. Rename this file to: CNAME (remove .template)
+# 2. Replace the domain below with your actual domain
+# 3. Configure your domain's DNS settings:
+#    - Add a CNAME record pointing to: yourusername.github.io
+#    - Or add A records pointing to GitHub's IP addresses
+#
+# Example: yourdomain.com
+# Then commit and push this CNAME file
+#
+# For more info: https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site
+
+your-custom-domain.com
